@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Devi Digital Studio - Complete photo, printing and photography studio in Jigani, Bengaluru.">
+  <meta name="theme-color" content="#b48a3c">
+  <title>Devi Digital Studio | Photo Studio in Jigani</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/config.js"></script>
+</head>
+<body>
+  <div id="topbar" class="topbar"><span>📍 Opp. Jigani Police Station, Bengaluru</span><span>Open for walk-ins • Call / WhatsApp for enquiries</span></div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-mark">D</span><span><b id="brandName">DEVI DIGITAL STUDIO</b><small id="brandTagline">Cinematic Memories 📸</small></span></a>
+    <nav id="nav"><a href="#home">Home</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><a id="headerWhatsapp" class="btn btn-gold" target="_blank">WhatsApp</a><button class="menu-btn" onclick="toggleMenu()">☰</button></div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR COMPLETE PHOTO & DIGITAL STUDIO IN JIGANI</p>
+        <h1>Capture it.<br><em>Print it.</em><br>Keep it forever.</h1>
+        <p class="hero-text">Passport & visa photos, professional printing, frames, photo gifts, restoration, wedding photography, drone coverage and more — all under one roof.</p>
+        <div class="hero-buttons"><a id="heroWhatsapp" class="btn btn-gold" target="_blank">💬 WhatsApp Us</a><a id="heroCall" class="btn btn-outline">📞 Call Now</a><a id="heroDirections" class="btn btn-outline" target="_blank">📍 Directions</a></div>
+        <div class="trust-row"><span>⭐ <b id="rating">4.8</b>/5 Google</span><span>•</span><span><b id="reviewCount">389+</b> reviews</span><span>•</span><span>Professional local studio</span></div>
+      </div>
+      <div class="hero-card"><div class="lens"><div class="lens-inner">📸</div></div><div class="hero-card-text"><b>Photography • Printing • Frames • Gifts</b><small>Fast, professional & local</small></div></div>
+    </section>
+
+    <section class="quick-services"><div class="container">
+      <div class="section-head"><p class="eyebrow">EVERYDAY STUDIO SERVICES</p><h2>Everything you need, <em>under one roof.</em></h2></div>
+      <div id="quickGrid" class="icon-grid"></div>
+    </div></section>
+
+    <section id="services" class="section"><div class="container">
+      <div class="section-head split"><div><p class="eyebrow">WHAT WE DO</p><h2>Our <em>Studio Services</em></h2></div><p>From a single passport photograph to a complete wedding production, we make the process simple and professional.</p></div>
+      <div id="serviceGrid" class="card-grid"></div>
+    </div></section>
+
+    <section id="pricing" class="section dark-section"><div class="container">
+      <div class="section-head split"><div><p class="eyebrow">CLEAR & SIMPLE</p><h2>Popular <em>Pricing</em></h2></div><p>Prices can be updated anytime from the Admin Panel. Ask us for custom requirements and bulk orders.</p></div>
+      <div id="priceGrid" class="price-grid"></div>
+    </div></section>
+
+    <section class="section package-section"><div class="container">
+      <div class="section-head"><p class="eyebrow">PREMIUM COVERAGE</p><h2>Photography <em>Packages</em></h2></div>
+      <div id="packageGrid" class="package-grid"></div>
+    </div></section>
+
+    <section id="gallery" class="section"><div class="container">
+      <div class="section-head split"><div><p class="eyebrow">REAL WORK • REAL MEMORIES</p><h2>Our <em>Gallery</em></h2></div><p>Replace the demo images from the Admin Panel with your own studio work.</p></div>
+      <div class="gallery-tabs" id="galleryTabs"></div><div id="galleryGrid" class="gallery-grid"></div>
+    </div></section>
+
+    <section class="video-banner"><div class="container video-inner"><div><p class="eyebrow">SEE OUR WORK IN ACTION</p><h2>Real moments. <em>Real stories.</em></h2><p>Show your best wedding or cinematic highlight video here.</p></div><a id="videoLink" class="play" target="_blank">▶</a></div></section>
+
+    <section id="reviews" class="section"><div class="container">
+      <div class="section-head center"><p class="eyebrow">CUSTOMER TRUST</p><h2>What our <em>customers say</em></h2><div class="rating-big">★ <span id="rating2">4.8</span> <small>• <span id="reviewCount2">389+</span> Google Reviews</small></div></div>
+      <div id="reviewGrid" class="review-grid"></div>
+      <div class="center"><a id="reviewsLink" class="btn btn-dark" target="_blank">Read All Google Reviews →</a></div>
+    </div></section>
+
+    <section id="about" class="section about"><div class="container about-grid"><div class="about-photo"><div class="about-badge">20+<small>Years of experience*</small></div></div><div><p class="eyebrow">ABOUT DEVI DIGITAL STUDIO</p><h2>Local service. <em>Professional results.</em></h2><p id="aboutText">We are a local photo and digital studio serving Jigani and nearby areas with professional photography, printing and personalized photo services.</p><div class="check-list"><span>✓ High-quality printing</span><span>✓ Professional photography</span><span>✓ Fast studio service</span><span>✓ Walk-ins welcome</span><span>✓ WhatsApp enquiries</span><span>✓ Custom packages available</span></div><small>*Edit the experience figure from Admin if required.</small></div></div></section>
+
+    <section id="contact" class="section contact-section"><div class="container contact-grid">
+      <div><p class="eyebrow">VISIT OUR STUDIO</p><h2>Let's create something <em>memorable.</em></h2><p>For passport photos and printing, walk in. For photography packages, call or WhatsApp us first.</p>
+      <div class="contact-cards"><div><b>📍 Address</b><span id="address">Opp. Jigani Police Station, Jigani, Bengaluru - 560105</span></div><div><b>📞 Phone</b><a id="phoneText"></a></div><div><b>✉️ Email</b><a id="emailText"></a></div></div></div>
+      <div class="contact-box"><h3>Quick Enquiry</h3><label>Name<input id="inqName" placeholder="Your name"></label><label>Phone<input id="inqPhone" placeholder="10-digit mobile number"></label><label>Service<select id="inqService"></select></label><label>Message<textarea id="inqMessage" rows="3" placeholder="Tell us what you need"></textarea></label><button class="btn btn-gold full" onclick="sendEnquiry()">Send on WhatsApp</button></div>
+    </div></section>
+    <section class="map-wrap"><iframe id="mapFrame" title="Devi Digital Studio location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></section>
+  </main>
+
+  <footer><div class="container footer-grid"><div><a class="brand"><span class="brand-mark">D</span><span><b>DEVI DIGITAL STUDIO</b><small>Cinematic Memories 📸</small></span></a><p>Capturing your precious moments forever.</p></div><div><b>Quick Links</b><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a></div><div><b>Contact</b><span id="footerPhone"></span><span id="footerAddress"></span><a id="footerWhatsapp" target="_blank">WhatsApp Us</a><a href="https://www.instagram.com/deviphotography_2008/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/shorts/lCS5Pp7gA5Y?feature=share" target="_blank" rel="noopener">YouTube</a></div></div><div class="footer-bottom">© <span id="year"></span> Devi Digital Studio. All rights reserved.</div></footer>
+  <div class="floating-socials" aria-label="Social media links">
+  <a class="floating-social whatsapp" href="https://wa.me/919482425889" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <a class="floating-social instagram" href="https://www.instagram.com/deviphotography_2008/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+  <a class="floating-social youtube" href="https://www.youtube.com/shorts/lCS5Pp7gA5Y?feature=share" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
+</div>
+  <script src="assets/app.js"></script>
+</body></html>
